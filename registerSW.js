@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/prepa-belle-ile/sw.js', { scope: '/prepa-belle-ile/' })})}
